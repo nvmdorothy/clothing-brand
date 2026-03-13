@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Interactive Q&A</title>
+
+<script>
+
+function showAnswer(id){
+
+var answer=document.getElementById(id);
+
+if(answer.style.display==="none"){
+answer.style.display="block";
+}
+else{
+answer.style.display="none";
+}
+
+}
+
+</script>
+
+<style>
+.question{
+cursor:pointer;
+color:blue;
+font-weight:bold;
+}
+
+.answer{
+display:none;
+margin-bottom:20px;
+}
+</style>
+
+</head>
+
+<body>
+
+<h1>Questions and Answers</h1>
+
+<nav>
+<a href="index.html">Home</a>
+<a href="about.html">About</a>
+<a href="gallery.html">Gallery</a>
+<a href="qa.html">Q & A</a>
+<a href="contact.html">Contact</a>
+</nav>
+
+<h3 class="question" onclick="showAnswer('a1')">What is a landing page?</h3>
+<p id="a1" class="answer">A landing page is a webpage designed for a specific purpose such as introducing a product or service.</p>
+
+<h3 class="question" onclick="showAnswer('a2')">What is multimedia?</h3>
+<p id="a2" class="answer">Multimedia refers to the use of different forms of content such as text, images, audio, video, and animation.</p>
+
+<h3 class="question" onclick="showAnswer('a3')">Why is website navigation important?</h3>
+<p id="a3" class="answer">Navigation helps users move between pages easily and improves user experience.</p>
+
+</body>
+</html>
